@@ -1,0 +1,138 @@
+source,section,lean,side,metro,feed_url
+ABC News,top,-0.25,center,,https://abcnews.go.com/abcnews/topstories
+Al Jazeera,world,0,center,,https://www.aljazeera.com/xml/rss/all.xml
+Ars Technica,tech,-0.5,center,,https://feeds.arstechnica.com/arstechnica/index
+Axios,top,0,center,,https://api.axios.com/feed/
+BBC Business,business,0,center,,https://feeds.bbci.co.uk/news/business/rss.xml
+BBC News,top,0,center,,https://feeds.bbci.co.uk/news/rss.xml
+BBC Technology,tech,0,center,,https://feeds.bbci.co.uk/news/technology/rss.xml
+BBC World,world,0,center,,https://feeds.bbci.co.uk/news/world/rss.xml
+Better Homes & Gardens,lifestyle,0,center,,https://feeds-api.dotdashmeredith.com/v1/rss/google/198df1e2-261c-478b-a469-2954823d1c07
+Bloomberg,top,0,center,,https://feeds.bloomberg.com/politics/news.rss
+Breitbart,top,2,right,,https://feeds.feedburner.com/breitbart
+CBS News,top,-0.25,center,,https://www.cbsnews.com/latest/rss/main
+CBS Sports,sports,0,center,,https://www.cbssports.com/rss/headlines/
+Christian Science Monitor,top,0,center,,https://rss.csmonitor.com/feeds/all
+CNBC,business,0,center,,https://www.cnbc.com/id/10001147/device/rss/rss.html
+CNN,top,-1,left,,http://rss.cnn.com/rss/cnn_topstories.rss
+ESPN,sports,0,center,,https://www.espn.com/espn/rss/news
+Esquire,lifestyle,-0.5,center,,https://www.esquire.com/rss/lifestyle.xml
+Forbes,business,1,right,,https://www.forbes.com/business/feed/
+Fox Business,business,2,right,,https://moxie.foxbusiness.com/google-publisher/latest.xml
+Fox News,top,2,right,,https://moxie.foxnews.com/google-publisher/latest.xml
+Fox News Lifestyle,lifestyle,2,right,,https://moxie.foxnews.com/google-publisher/lifestyle.xml
+Fox News Tech,tech,2,right,,https://moxie.foxnews.com/google-publisher/tech.xml
+Fox News World,world,1.5,right,,https://moxie.foxnews.com/google-publisher/world.xml
+Fox Sports,sports,1.5,right,,https://moxie.foxnews.com/google-publisher/sports.xml
+Guardian Business,business,-1.5,left,,https://www.theguardian.com/business/rss
+Guardian Life & Style,lifestyle,-1.5,left,,https://www.theguardian.com/lifeandstyle/rss
+Guardian Sport,sports,-1.5,left,,https://www.theguardian.com/sport/rss
+Guardian World,world,-1.5,left,,https://www.theguardian.com/world/rss
+MarketWatch,top,0,center,,https://feeds.content.dowjones.io/public/rss/mw_topstories
+Mother Jones,top,-2,left,,https://www.motherjones.com/feed/
+MS NOW,top,-2,left,,https://www.ms.now/feed
+National Review,top,1.5,right,,https://www.nationalreview.com/feed/
+NBC News,top,-1,left,,https://feeds.nbcnews.com/nbcnews/public/news
+New York Post,top,1.5,right,,https://nypost.com/feed/
+Newsweek,top,-0.25,center,,https://www.newsweek.com/rss
+NPR,top,-0.25,center,,https://feeds.npr.org/1001/rss.xml
+NPR Arts & Life,lifestyle,-1,left,,https://feeds.npr.org/1008/rss.xml
+NPR World,world,-1,left,,https://feeds.npr.org/1004/rss.xml
+NY Post Lifestyle,lifestyle,1.5,right,,https://nypost.com/lifestyle/feed/
+NY Post Tech,tech,1.5,right,,https://nypost.com/tech/feed/
+NYT Business,business,-1,left,,https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+NYT Style,lifestyle,-1,left,,https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml
+NYT World,world,-1,left,,https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+PBS NewsHour,top,0,center,,https://www.pbs.org/newshour/feeds/rss/headlines
+Politico,top,-1,left,,https://rss.politico.com/politics-news.xml
+ProPublica,top,-1,left,,https://feeds.propublica.org/propublica/main
+RealClearPolitics,top,0.25,center,,https://www.realclearpolitics.com/index.xml
+Salon,top,-2,left,,https://www.salon.com/feed/
+Slate,top,-2,left,,https://slate.com/feeds/all.rss
+TechCrunch,tech,-0.5,center,,https://techcrunch.com/feed/
+The American Conservative,top,1.5,right,,https://www.theamericanconservative.com/feed/
+The Atlantic,top,-1,left,,https://www.theatlantic.com/feed/all/
+The Blaze,top,2,right,,https://www.theblaze.com/feeds/feed.rss
+The Daily Beast,top,-2,left,,https://www.thedailybeast.com/arc/outboundfeeds/rss/articles/?outputType=xml
+The Daily Caller,top,1.5,right,,https://dailycaller.com/feed/
+The Daily Signal,top,2,right,,https://www.dailysignal.com/feed/
+The Daily Wire,top,2,right,,https://www.dailywire.com/feeds/rss.xml
+The Dispatch,top,1,right,,https://thedispatch.com/feed/
+The Federalist,top,2,right,,https://thefederalist.com/feed/
+The Free Press,top,1,right,,https://www.thefp.com/feed
+The Guardian US,top,-1.5,left,,https://www.theguardian.com/us-news/rss
+The Hill,top,0,center,,https://thehill.com/feed/
+The Nation,top,-2,left,,https://www.thenation.com/feed/?post_type=article
+The New Republic,top,-2,left,,https://newrepublic.com/rss.xml
+The New York Times,top,-1,left,,https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+The Verge,tech,-1,left,,https://www.theverge.com/rss/index.xml
+UPI,top,0,center,,https://rss.upi.com/news/top_news.rss
+Vanity Fair,lifestyle,-1,left,,https://www.vanityfair.com/feed/rss
+Vox,top,-2,left,,https://www.vox.com/rss/index.xml
+Wall Street Journal,top,0.25,center,,https://feeds.a.dj.com/rss/RSSWorldNews.xml
+Washington Examiner,top,1.5,right,,https://www.washingtonexaminer.com/feed
+Washington Free Beacon,top,2,right,,https://freebeacon.com/feed/
+Washington Times,top,1.5,right,,https://www.washingtontimes.com/rss/headlines/news/
+Wired,tech,-1,left,,https://www.wired.com/feed/rss
+WSJ Business,business,0.5,center,,https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml
+6abc,local,-0.5,center,philly,https://6abc.com/feed/
+ABC13 Houston,local,-0.5,center,houston,https://abc13.com/feed/
+ABC15 Arizona,local,-0.5,center,phoenix,https://www.abc15.com/index.rss
+ABC7 Bay Area,local,-0.5,center,sf,https://abc7news.com/feed/
+ABC7 Chicago,local,-0.5,center,chicago,https://abc7chicago.com/feed/
+ABC7 Los Angeles,local,-0.5,center,la,https://abc7.com/feed/
+ABC7 New York,local,-0.5,center,nyc,https://abc7ny.com/feed/
+Atlanta News First,local,0,center,atlanta,https://www.atlantanewsfirst.com/arc/outboundfeeds/rss/?outputType=xml
+AZ Mirror,local,-1,left,phoenix,https://azmirror.com/feed/
+Block Club Chicago,local,-1,left,chicago,https://blockclubchicago.org/feed/
+Boston.com,local,-0.5,center,boston,https://www.boston.com/feed/
+Capitol Hill Seattle,local,0,center,seattle,https://www.capitolhillseattle.com/feed
+CBS Boston,local,-0.5,center,boston,https://www.cbsnews.com/boston/latest/rss/main
+CBS Chicago,local,-0.5,center,chicago,https://www.cbsnews.com/chicago/latest/rss/main
+CBS Colorado,local,-0.5,center,denver,https://www.cbsnews.com/colorado/latest/rss/main
+CBS Los Angeles,local,-0.5,center,la,https://www.cbsnews.com/losangeles/latest/rss/main
+CBS Miami,local,-0.5,center,miami,https://www.cbsnews.com/miami/latest/rss/main
+CBS New York,local,-0.5,center,nyc,https://www.cbsnews.com/newyork/latest/rss/main
+CBS News Atlanta,local,-0.5,center,atlanta,https://www.cbsnews.com/atlanta/latest/rss/main
+CBS News Texas,local,-0.5,center,dallas,https://www.cbsnews.com/texas/latest/rss/main
+CBS Philadelphia,local,-0.5,center,philly,https://www.cbsnews.com/philadelphia/latest/rss/main
+CBS San Francisco,local,-0.5,center,sf,https://www.cbsnews.com/sanfrancisco/latest/rss/main
+Denverite,local,-1,left,denver,https://denverite.com/feed/
+Fort Worth Report,local,0,center,dallas,https://fortworthreport.org/feed
+Fox 10 Phoenix,local,1,right,phoenix,https://www.fox10phoenix.com/rss/category/news
+Fox 11 Los Angeles,local,1.5,right,la,https://www.foxla.com/rss/category/news
+Fox 26 Houston,local,1,right,houston,https://www.fox26houston.com/rss/category/news
+Fox 29,local,1,right,philly,https://www.fox29.com/rss/category/news
+Fox 31 Denver,local,1,right,denver,https://kdvr.com/feed/
+Fox 4 Dallas,local,1,right,dallas,https://www.fox4news.com/rss/category/news
+Fox 5 Atlanta,local,1,right,atlanta,https://www.fox5atlanta.com/rss/category/news
+Fox 5 DC,local,1,right,dc,https://www.fox5dc.com/rss/category/news
+Fox 5 New York,local,1,right,nyc,https://www.fox5ny.com/rss/category/news
+Fox 5 San Diego,local,1,right,sandiego,https://fox5sandiego.com/feed/
+Gothamist,local,-1,left,nyc,https://gothamist.com/feed
+Houston Public Media,local,-0.5,center,houston,https://www.houstonpublicmedia.org/feed/
+KPBS,local,-1,left,sandiego,https://www.kpbs.org/news/index.rss
+KQED,local,-1,left,sf,https://ww2.kqed.org/news/feed
+KTLA,local,0.5,center,la,https://ktla.com/feed/
+KTVU,local,0.5,center,sf,https://www.ktvu.com/rss/category/news
+LA Times,local,-1,left,la,https://www.latimes.com/local/rss2.0.xml
+LAist,local,-1,left,la,https://laist.com/index.rss
+Mission Local,local,-1,left,sf,https://missionlocal.org/feed/
+NBC 5 DFW,local,0,center,dallas,https://www.nbcdfw.com/?rss=y
+NBC 6 South Florida,local,-0.5,center,miami,https://www.nbcmiami.com/news/local/feed/
+NBC4 Washington,local,-0.5,center,dc,https://www.nbcwashington.com/news/local/feed/
+PhillyVoice,local,0,center,philly,https://www.phillyvoice.com/feed/
+PIX11,local,0.5,center,nyc,https://pix11.com/feed/
+Q13 Fox Seattle,local,1,right,seattle,https://www.q13fox.com/rss/category/news
+Streetsblog LA,local,-1,left,la,https://la.streetsblog.org/feed
+The Colorado Sun,local,-0.5,center,denver,https://coloradosun.com/feed/
+Universal Hub,local,-0.5,center,boston,https://www.universalhub.com/rss.xml
+Voice of San Diego,local,-1,left,sandiego,https://voiceofsandiego.org/feed/
+WAMU,local,-1,left,dc,https://wamu.org/feed/
+WBEZ,local,-1,left,chicago,https://www.wbez.org/rss
+WBUR,local,-1,left,boston,https://www.wbur.org/feed
+West Seattle Blog,local,0,center,seattle,https://westseattleblog.com/feed
+WGN,local,0.5,center,chicago,https://wgntv.com/feed/
+WHYY,local,-1,left,philly,https://whyy.org/feed/
+WLRN,local,-0.5,center,miami,https://www.wlrn.org/tags/local-news.rss
+WTOP,local,0,center,dc,https://wtop.com/feed/

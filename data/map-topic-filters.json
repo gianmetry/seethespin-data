@@ -1,0 +1,63 @@
+{
+  "_about": "Per-side topic keywords used by the Headlines map only. Headlines matching 'avoid' are hidden on the map for outlets on that side; 'highlight' makes tiles larger. Compare, trends, reports and the API count every headline. 'all' drops spam everywhere. Before 2026-12-19 the per-side 'avoid' lists also dropped headlines before storage. Regex strings, case-insensitive.",
+  "all": [
+    "sponsored",
+    "advertisement",
+    "giveaway",
+    "horoscope",
+    "crossword",
+    "wordle",
+    "deals? of the day",
+    "best .* deals"
+  ],
+  "left": {
+    "highlight": [],
+    "avoid": [
+      "\\b(?<!job )(?<!house )(?<!bargain )(?<!treasure )hunt(ing|ers?)\\b",
+      "\\bpollut(ion|ed|ant|ants)\\b",
+      "\\bguns?\\b",
+      "\\bfirearms?\\b",
+      "second amendment",
+      "\\bnra\\b",
+      "\\babortions?\\b",
+      "roe v\\.? wade",
+      "pro-?(life|choice)",
+      "reproductive (rights|health|freedom)"
+    ]
+  },
+  "center": {
+    "highlight": [],
+    "avoid": []
+  },
+  "right": {
+    "highlight": [],
+    "avoid": [
+      "transgender",
+      "\\btrans (women|woman|men|man|athletes?|rights|kids|youth|people|community)\\b",
+      "non-?binary",
+      "gender identity",
+      "\\bwoke(ism|ness)?\\b",
+      "lgbtq?\\+?",
+      "\\b(gay|lesbian|bisexual|queer)\\b",
+      "same-sex",
+      "pride month",
+      "drag (queen|show|story)",
+      "environmental(ism|ist|ists)?\\b",
+      "climate (change|crisis|action)",
+      "global warming",
+      "\\bemissions\\b",
+      "renewable",
+      "\\byoga\\b",
+      "\\bnutrition(ist)?\\b",
+      "\\bequality\\b",
+      "\\bequity\\b",
+      "\\bdei\\b",
+      "\\bdiversity\\b",
+      "social justice",
+      "\\bprogressives?\\b",
+      "\\bimmigra(tion|nts?)\\b",
+      "\\bmigrants?\\b",
+      "\\basylum\\b"
+    ]
+  }
+}
